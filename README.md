@@ -269,6 +269,7 @@ WhynotTV、TianxingChen（陈天行）、穆尧_YaoMarkMu、许华哲 Harry、�
 
 - Simulately（社区维护的仿真器 wiki，选仿真器时的第一站）：[website](https://simulately.wiki/)
 - 巨神研习社：[website](http://www.jushenyanxishe.com/)
+- embodied.guide（独立的具身硬件与机器人 AI 模型目录，查人形、四足、机械臂、灵巧手和 VLA 等模型参数时用；每个参数都附一手来源和核对日期）：[website](https://embodied.guide/)
 
 #### 英文 newsletter / 媒体 / 播客
 
