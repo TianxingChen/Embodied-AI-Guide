@@ -198,6 +198,8 @@
 
 ## (7) Companies —— 公司与硬件生态
 
+查阅不同厂商的机器人本体时，可以先用 [BotsTest](https://botstest.com/) 查找人形、四足或机械臂机型，再沿规格旁的来源链接回到厂商资料。
+
 | 公司 | 主营产品 | 说明 |
 | --- | --- | --- |
 | [松灵 AgileX](https://www.agilex.ai/) | [PIPER 六轴机械臂](https://global.agilex.ai/products/piper)<br>[PIKA 数采方案](https://global.agilex.ai/products/pika)<br>[Cobot Magic 双臂遥操作平台](https://global.agilex.ai/products/cobot-magic)<br>[全部产品（含移动底盘）](https://global.agilex.ai/collections/all) | 面向教育科研；[开源仓库](https://github.com/agilexrobotics) |
