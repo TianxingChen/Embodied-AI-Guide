@@ -306,6 +306,7 @@ WhynotTV、TianxingChen（陈天行）、穆尧_YaoMarkMu、许华哲 Harry、�
 - Awesome **RL-VLA** for Robotic Manipulation（Haoyuan Deng）：[repo](https://github.com/Denghaoyuan123/Awesome-RL-VLA)
 - Awesome **Efficient-VLA** for Robotic Manipulation（Weifan Guan）：[repo](https://github.com/guanweifan/awesome-efficient-vla)
 - Awesome Embodied Data：[project](https://jasper-aaa.github.io/embodied-data-pyramid/)｜[repo](https://github.com/worldbench/awesome-embodied-data-pyramid)｜[arXiv](https://arxiv.org/abs/2607.24744v1)
+- Awesome Robot Skill Learning：[repo](https://github.com/erdemtbao/Awesome-Robot-Skill-Learning)
 
 ### (3.6) 年度趋势总结
 
