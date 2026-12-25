@@ -51,6 +51,7 @@
 | --- | --- | --- |
 | 《机器人学简介》（教材 PDF） | [link](../files/%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E7%AE%80%E4%BB%8B.pdf) | 质量高，适合系统性阅读 |
 | Robotic Systems（Illinois） | [link](https://motion.cs.illinois.edu/RoboticSystems/) | 偏「系统化机器人学」的组织方式 |
+| itwalks（小型步行机器人） | [link](https://github.com/abdumutalipabay0/itwalks) | MIT 开源的 Coding Agent 技能：Agent 按文字描述画出舵机步行机器人，itwalks 在 MuJoCo 中找步态、测试并导出 Arduino / ESP32 / Pico 程序，可在买零件前先用仿真检查设计；目前只有仿真结果，尚无实物 |
 
 ---
 
